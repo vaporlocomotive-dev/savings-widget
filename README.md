@@ -93,7 +93,7 @@ xcodebuild build -project SavingsWidget.xcodeproj -scheme SavingsWidget -destina
 xcodebuild test -project SavingsWidget.xcodeproj -scheme SavingsWidget -destination "$destination" CODE_SIGNING_ALLOWED=NO
 ```
 
-`SavingsWidget` 스킴은 앱과 위젯 확장을 빌드하고 `SavingsWidgetTests`의 XCTest 109개를 실행합니다.
+`SavingsWidget` 스킴은 앱과 위젯 확장을 빌드하고 `SavingsWidgetTests`의 XCTest 112개를 실행합니다.
 
 ## CI
 

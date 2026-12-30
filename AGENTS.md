@@ -70,7 +70,7 @@ xcodebuild test -project SavingsWidget.xcodeproj -scheme SavingsWidget -destinat
 | --- | --- | --- |
 | Android JVM | `CrossPlatformParityTest` 5, `FormatTest` 8, `SavingsCalculatorTest` 27, `SavingsUiTest` 35, `SavingsWidgetContentTest` 40 | 5개 클래스, 115개 |
 | Android 계측 | `AppDeviceVerificationTest` 4 (딥링크·리시버·targetSdk 37·백업금지 검증, 전용 DataStore의 CRUD·손상 백업, 위젯 갱신, 오프스크린 실기기 12장 렌더링), `WidgetSnapshotTest` 2 (단일·포트폴리오 10개 상태 × 라이트·다크 20장 스냅샷 + 딥링크 인텐트) | 2개 클래스, 6개 |
-| iOS XCTest | `AmountInputTests` 3, `CrossPlatformParityTests` 5, `FormatTests` 8, `SavingsAppFeaturesTests` 20, `SavingsCalculatorTests` 31, `SavingsStoreTests` 17, `SavingsWidgetExtensionTests` 25 | 7개 클래스, 109개 |
+| iOS XCTest | `AmountInputTests` 3, `CrossPlatformParityTests` 5, `FormatTests` 8, `SavingsAppFeaturesTests` 20, `SavingsCalculatorTests` 31, `SavingsStoreTests` 19, `SavingsWidgetExtensionTests` 26 | 7개 클래스, 112개 |
 
 ## 작업 시 주의사항
 
